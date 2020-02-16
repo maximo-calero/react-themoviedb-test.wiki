@@ -7,3 +7,5 @@ To build this app I use **create-react-app** with the option to use **Typescript
 * ES-next compliance
 * Types increase productivity and it allows us refactoring in a easier way.
 
+For this Application I use an **oriented class approach**.
+
