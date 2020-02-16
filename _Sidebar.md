@@ -6,3 +6,5 @@
 [Implementation overview](https://github.com/maximo-calero/react-themoviedb-test/wiki/Implementation-overview)
 
 [Additional dependencies](https://github.com/maximo-calero/react-themoviedb-test/wiki/Additional-dependencies)
+
+[Components structure](https://github.com/maximo-calero/react-themoviedb-test/wiki/Components-structure)
