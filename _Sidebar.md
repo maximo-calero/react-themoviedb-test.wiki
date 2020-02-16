@@ -14,3 +14,5 @@
 ### Main Components
 
 [Home page component](https://github.com/maximo-calero/react-themoviedb-test/wiki/Home-page-component)
+
+[My rating page component](https://github.com/maximo-calero/react-themoviedb-test/wiki/My-rating-page-component)
