@@ -8,3 +8,5 @@
 [Additional dependencies](https://github.com/maximo-calero/react-themoviedb-test/wiki/Additional-dependencies)
 
 [Components structure](https://github.com/maximo-calero/react-themoviedb-test/wiki/Components-structure)
+
+[DataService](https://github.com/maximo-calero/react-themoviedb-test/wiki/DataService)
