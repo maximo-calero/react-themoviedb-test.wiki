@@ -1,6 +1,16 @@
 Taking the advantages of Typescript I created a DataService that implements IDataService interface located in the DataServiceInterfaces.ts file to have all methods related with the API. 
 
-The idea is have the option to work with a mock service to avoid interact with the final API. In my case I use for mock AI json-server. In this case this option is pending to implement.
+The idea is have the option to work with a mock service to avoid interact always with the final API. In my case I use for mock API json-server. In this case this option is pending to implement.
+
+To implement the functionality of this application I implemented these methods:
+* **getConfiguration**: To have a basic configuration of API like the image sizes.
+* **searchMovies**: To search movies based in a text query.
+* **searchTvShows**: To search TV shows based in a text query.
+* **getGenres**: To get all genres related with movies or tv shows.
+* **getKeywords**: To get the Keywords asoociated to a movie or tv show.
+* **getRatedMovie**: To get the rate applied to a movie.
+* **getAccountRatedMovies**: To get all rated movies of the account.
+* **rateMovie**: To rate a movie *.
 
 The DataService class use a model defined in the model folder. 
 
