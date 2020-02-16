@@ -1,3 +1,4 @@
+# React The Movie Database Test
 Welcome to the react-themoviedb-test wiki!
 
 This repo has the code for an Single Page Application to show my knowledge in React.
@@ -11,9 +12,7 @@ This Application is published in the following URL:
 
 [The Movie DB React](https://maximo-calero.github.io/react-themoviedb-test)
 
-
-
-Installation
+## Installation
 1. Clone this repo
 2. Install dependencies executing `npm install`
 3. In the env.js file update the following variables with your own information:
