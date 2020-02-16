@@ -10,3 +10,7 @@
 [Components structure](https://github.com/maximo-calero/react-themoviedb-test/wiki/Components-structure)
 
 [DataService](https://github.com/maximo-calero/react-themoviedb-test/wiki/DataService)
+
+### Main Components
+
+[Home page component](https://github.com/maximo-calero/react-themoviedb-test/wiki/Home-page-component)
