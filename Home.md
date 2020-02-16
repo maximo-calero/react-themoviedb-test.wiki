@@ -11,5 +11,5 @@ This Application is published in the following URL:
 
 [The Movie DB React](https://maximo-calero.github.io/react-themoviedb-test)
 
-You can fin
+You can find more details in this Wiki about this implementation.
 
